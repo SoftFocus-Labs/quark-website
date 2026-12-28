@@ -1,0 +1,16 @@
+{
+  "shortcuts": [
+    {
+      "name": "Start development server",
+      "command": "pnpm dev"
+    },
+    {
+      "name": "Run ESLint",
+      "command": "pnpm lint"
+    },
+    {
+      "name": "Create production build",
+      "command": "pnpm build"
+    }
+  ]
+}
