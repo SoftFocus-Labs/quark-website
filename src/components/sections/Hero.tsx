@@ -11,12 +11,12 @@ export function Hero() {
       <div className="container hero__inner">
         <h1 className="hero__title">
           The hackable editor,
-          <span className="hero__title-accent"> evolved.</span>
+          <span className="hero__title-accent"> continued.</span>
         </h1>
         <p className="hero__lead">
-          Quark keeps the speed, craft, and hackability that made Atom a favorite, and
-          brings it forward with built-in agentic tools, a real terminal, and a workflow that
-          feels alive.
+          Atom was discontinued. It wasn't finished. Quark keeps the speed, craft, and hackability that made Atom a favorite, and
+          brings it forward with built-in agentic tools, a real terminal, and workflows that
+          feel alive.
         </p>
         <ButtonGroup>
           <Button href="#agentic">See what&apos;s new</Button>
@@ -25,7 +25,6 @@ export function Hero() {
             <span>GitHub</span>
           </Button>
         </ButtonGroup>
-        <p className="hero__note">Built for developers who never stopped loving Atom.</p>
       </div>
 
       <div className="container hero__media">

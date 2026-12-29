@@ -9,6 +9,7 @@ const capabilities = [
   'Built-in support for Claude Code, Codex, and OpenCode',
   'See code appear in real time as agents work',
   'Review changes in context, without leaving your editor',
+  'AI features are optional, and not forced on the user'
 ]
 
 const highlights = [
@@ -35,15 +36,13 @@ export function Agentic() {
         label="Agentic coding"
         heading={
           <>
-            An editor that works
-            <span className="text-accent"> with you.</span>
+            An editor that works with you.
           </>
         }
         layout="split"
       >
-        Other forks kept the editor. Quark kept the momentum. Bring modern agentic coding into the
-        place you already write code, with support for Claude Code, Codex, and OpenCode out
-        of the box.
+        Other forks keep the editor. Quark keeps the momentum. Bring modern agentic coding into the
+        place you already write code, with native support for Claude Code, Codex, and OpenCode.
       </SectionIntro>
 
       <AppWindow
@@ -59,6 +58,8 @@ export function Agentic() {
             Quark doesn&apos;t hide the magic behind a spinner. You can watch agents write code in
             real time, follow along as they reason through a problem, and step in the moment you
             have a better idea. It&apos;s pair programming with a bit of spark.
+            Plus, we don&apos;t force AI features on you. The editor opens with them hidden by default,
+            and they&apos;re only a click away if you need them.
           </p>
           <CheckList items={capabilities} />
         </div>
