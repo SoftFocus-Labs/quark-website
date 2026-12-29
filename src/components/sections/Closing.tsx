@@ -2,7 +2,6 @@ import { GITHUB_URL } from '../../constants'
 import { Button } from '../ui/Button'
 import { ButtonGroup } from '../ui/ButtonGroup'
 import { GitHubIcon } from '../ui/GitHubIcon'
-import { SectionLabel } from '../ui/SectionLabel'
 import './Closing.css'
 
 export function Closing() {
