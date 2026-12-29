@@ -164,6 +164,9 @@
   border: 1px solid #4a505c;
   color: var(--text);
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .nav__links .nav__cta:hover {
