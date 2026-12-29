@@ -18,17 +18,14 @@
   gap: 14px;
 }
 
-.footer__name {
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--heading);
-  line-height: 1.2;
+.footer__logo {
+  width: auto;
+  max-height: 40px;
 }
 
 .footer__tagline {
   font-size: 13px;
   color: var(--text-muted);
-  margin-top: 4px;
 }
 
 .footer__meta {

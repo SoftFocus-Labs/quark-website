@@ -15,17 +15,14 @@
 .nav__brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   text-decoration: none;
   color: var(--heading);
   flex-shrink: 0;
 }
 
-.nav__name {
-  font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--heading);
+.nav__logo {
+  width: auto;
+  max-height: 32px;
 }
 
 .nav__links {

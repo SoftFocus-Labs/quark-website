@@ -1,5 +1,4 @@
 import { GITHUB_URL } from '../../constants'
-import { BrandMark } from '../ui/BrandMark'
 import { ExternalLink } from '../ui/ExternalLink'
 import { GitHubIcon } from '../ui/GitHubIcon'
 import './Header.css'
@@ -15,8 +14,13 @@ export function Header() {
     <header className="nav">
       <div className="container nav__inner">
         <a className="nav__brand" href="#top" aria-label="Quark home">
-          <BrandMark />
-          <span className="nav__name">Quark</span>
+          <img
+            className="nav__logo"
+            src="./quark-lockup.svg"
+            alt="Quark"
+            width={1339}
+            height={301}
+          />
         </a>
         <nav className="nav__links" aria-label="Primary">
           {navLinks.map((link) => (
