@@ -36,6 +36,8 @@ This has a few consequences:
 
 The React Compiler is enabled, so don't add `useMemo`, `useCallback` or `memo` by hand for performance.
 
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes `dist/` to GitHub Pages. `dist/` is gitignored; don't commit it.
+
 ## Component architecture
 
 `src/App.tsx` only composes the page. Don't put markup or copy in it. Everything else lives in `src/components/`:
