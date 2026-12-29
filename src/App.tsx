@@ -1,6 +1,6 @@
 import './App.css'
 
-const GITHUB_URL = 'https://github.com/quark-editor/quark'
+const GITHUB_URL = 'https://github.com/mattarms27/quark'
 
 const workflowFeatures = [
   {
