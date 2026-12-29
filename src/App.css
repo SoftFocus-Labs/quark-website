@@ -282,7 +282,7 @@
    Proof strip
    =========================================== */
 .proof {
-  margin-top: -16px;
+  margin-top: -32px;
   background: linear-gradient(180deg, #30343d 0%, var(--bg-raised) 100%);
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
