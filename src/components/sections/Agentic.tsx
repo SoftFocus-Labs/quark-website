@@ -16,7 +16,7 @@ const highlights = [
   {
     title: 'Your provider, your call',
     description:
-      'Bring the tools you already trust. Quark works with Claude Code, Codex, and OpenCode, so you can pick the right model for the job.',
+      'Bring the tools you already trust. Quark works with major AI providers and frontier models, so you can pick the right agent for the job.',
     image: './agents-model-menu.png',
     alt: 'Quark agent panel showing model and provider selection menu',
   },

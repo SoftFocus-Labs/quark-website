@@ -3,15 +3,15 @@ import './Proof.css'
 const highlights = [
   {
     value: 'Atom DNA',
-    label: 'The hackable feel you remember, thoughtfully carried forward.',
+    label: 'The hackable feel and iconic UI you remember, thoughtfully carried forward.',
   },
   {
     value: 'Agent-ready',
-    label: 'Claude Code, Codex, and OpenCode, built right in.',
+    label: 'Build with your favourite AI model without leaving the app.',
   },
   {
     value: 'Still yours',
-    label: 'Shortcuts, themes, and a workflow you can make your own.',
+    label: 'Shortcuts, themes, and workflows you can make your own.',
   },
 ]
 
