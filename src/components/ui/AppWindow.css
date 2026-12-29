@@ -1,0 +1,22 @@
+.app-window {
+  border-radius: 10px;
+  background: #1e2027;
+  overflow: hidden;
+}
+
+.app-window img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1b1d23;
+}
+
+.app-window--hero {
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+.app-window--feature {
+  box-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.04) inset,
+    0 18px 50px rgba(0, 0, 0, 0.35);
+}

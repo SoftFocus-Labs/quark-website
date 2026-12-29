@@ -1,0 +1,21 @@
+.button-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.button-group--center {
+  justify-content: center;
+}
+
+@media (max-width: 720px) {
+  .button-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .button-group--center {
+    justify-content: flex-start;
+  }
+}

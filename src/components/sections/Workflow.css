@@ -1,0 +1,52 @@
+.workflow-terminal {
+  display: grid;
+  grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 36px;
+  padding: 28px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.workflow-terminal__title {
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+  max-width: 420px;
+}
+
+.workflow-terminal__text {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 420px;
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1100px) {
+  .workflow-terminal {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .workflow-terminal__title,
+  .workflow-terminal__text {
+    max-width: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .workflow-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .workflow-terminal {
+    padding: 20px;
+  }
+}

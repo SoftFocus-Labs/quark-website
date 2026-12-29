@@ -1,0 +1,19 @@
+.customize-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+}
+
+/* The lead card sits beside the two stacked cards. */
+.customize-grid > :first-child {
+  grid-row: span 2;
+}
+
+@media (max-width: 900px) {
+  .customize-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .customize-grid > :first-child {
+    grid-row: auto;
+  }
+}

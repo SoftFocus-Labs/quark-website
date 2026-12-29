@@ -122,29 +122,8 @@ code {
   margin-inline: auto;
 }
 
-.section-label {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+.text-accent {
   color: var(--accent);
-  margin-bottom: 18px;
-}
-
-.section-heading {
-  font-size: clamp(30px, 4.5vw, 46px);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin-bottom: 20px;
-  max-width: 780px;
-}
-
-.section-lead {
-  font-size: 18px;
-  line-height: 1.8;
-  color: var(--text-muted);
-  max-width: 700px;
 }
 
 .sr-only {
@@ -165,8 +144,5 @@ code {
   }
   .container {
     width: min(100% - 40px, var(--max-width));
-  }
-  .section-lead {
-    font-size: 17px;
   }
 }

@@ -1,0 +1,49 @@
+.agent-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 48px;
+  align-items: start;
+  margin-top: 42px;
+}
+
+.agent-grid__kicker {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-amber);
+  margin-bottom: 16px;
+}
+
+.agent-grid__title {
+  font-size: clamp(28px, 3.5vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+  max-width: 480px;
+}
+
+.agent-grid__text {
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+
+.agent-grid__cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1100px) {
+  .agent-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .agent-grid__text,
+  .agent-grid__title {
+    max-width: 700px;
+  }
+}

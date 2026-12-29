@@ -1,0 +1,18 @@
+.feature-section {
+  padding: 96px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.feature-section--default {
+  background: var(--bg);
+}
+
+.feature-section--dark {
+  background: #1f2128;
+}
+
+@media (max-width: 720px) {
+  .feature-section {
+    padding: 72px 0;
+  }
+}
