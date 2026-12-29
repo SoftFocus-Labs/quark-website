@@ -71,10 +71,6 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="container hero__inner">
-            <p className="eyebrow hero__eyebrow">
-              <span className="eyebrow__line" aria-hidden="true" />
-              A fork of Atom, built for what comes next
-            </p>
             <h1 className="hero__title">
               The hackable editor,
               <span className="hero__title-accent"> evolved.</span>
@@ -99,15 +95,6 @@ function App() {
 
           <div className="container hero__media">
             <div className="window">
-              <div className="window__chrome">
-                <div className="window__dots" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-                <p className="window__title">editor-overview &mdash; Quark</p>
-                <div className="window__chrome-spacer" aria-hidden="true" />
-              </div>
               <img
                 src="./editor-overview.png"
                 alt="Quark editor showing project files, code editor, and agent panel"
@@ -156,15 +143,6 @@ function App() {
             </div>
 
             <div className="window window--feature">
-              <div className="window__chrome">
-                <div className="window__dots" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-                <p className="window__title">agents at work</p>
-                <div className="window__chrome-spacer" aria-hidden="true" />
-              </div>
               <img
                 src="./agents-working-on-task.png"
                 alt="Quark editor with an AI agent actively working on a coding task"
@@ -178,7 +156,7 @@ function App() {
 
             <div className="agent-grid">
               <div className="agent-grid__copy">
-                <p className="agent-grid__kicker">A little bit of personality</p>
+                <p className="agent-grid__kicker">Developer experience with personality</p>
                 <h3 className="agent-grid__title">Watch it think. Watch it build.</h3>
                 <p className="agent-grid__text">
                   Quark doesn&apos;t hide the magic behind a spinner. You can watch agents write code
@@ -277,15 +255,6 @@ function App() {
                 </p>
               </div>
               <div className="window window--feature window--compact">
-                <div className="window__chrome">
-                  <div className="window__dots" aria-hidden="true">
-                    <span />
-                    <span />
-                    <span />
-                  </div>
-                  <p className="window__title">integrated terminal</p>
-                  <div className="window__chrome-spacer" aria-hidden="true" />
-                </div>
                 <img
                   src="./integrated-terminal.png"
                   alt="Quark editor with an integrated terminal panel open"
