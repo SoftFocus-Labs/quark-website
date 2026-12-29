@@ -81,13 +81,8 @@
    Nav
    =========================================== */
 .nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
   background: rgba(34, 36, 43, 0.92);
   border-bottom: 1px solid rgba(58, 63, 74, 0.7);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
 }
 
 .nav__inner {
