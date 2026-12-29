@@ -251,11 +251,8 @@
    =========================================== */
 .window {
   border-radius: 10px;
-  border: 1px solid #484e59;
   background: #1e2027;
-  box-shadow:
-    0 2px 0 rgba(255, 255, 255, 0.04) inset,
-    0 24px 70px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
   overflow: hidden;
 }
 
