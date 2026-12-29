@@ -13,7 +13,7 @@ export function Closing() {
         <h2 className="closing__title">Some editors deserve a second act.</h2>
         <p className="closing__lead">
           Atom shaped how a generation of developers felt about their tools. Quark is here to keep
-          that spirit alive &mdash; with the modern features you actually need.
+          that spirit alive, with the modern features you actually need.
         </p>
         <ButtonGroup align="center">
           <Button href={GITHUB_URL} external>

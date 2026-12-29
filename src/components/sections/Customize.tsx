@@ -8,7 +8,7 @@ export function Customize() {
     <FeatureSection id="customize">
       <SectionIntro label="Make it yours" heading="Your editor. Your rules." layout="split">
         Quark is built to be shaped by the people who use it. Tweak shortcuts, tune the feel, and
-        make the editor fit your hands &mdash; not the other way around.
+        make the editor fit your hands, not the other way around.
       </SectionIntro>
 
       <div className="customize-grid">

@@ -42,7 +42,7 @@ export function Agentic() {
         layout="split"
       >
         Other forks kept the editor. Quark kept the momentum. Bring modern agentic coding into the
-        place you already write code &mdash; with support for Claude Code, Codex, and OpenCode out
+        place you already write code, with support for Claude Code, Codex, and OpenCode out
         of the box.
       </SectionIntro>
 

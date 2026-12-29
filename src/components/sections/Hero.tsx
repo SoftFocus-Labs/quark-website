@@ -14,7 +14,7 @@ export function Hero() {
           <span className="hero__title-accent"> evolved.</span>
         </h1>
         <p className="hero__lead">
-          Quark keeps the speed, craft, and hackability that made Atom a favorite &mdash; and
+          Quark keeps the speed, craft, and hackability that made Atom a favorite, and
           brings it forward with built-in agentic tools, a real terminal, and a workflow that
           feels alive.
         </p>

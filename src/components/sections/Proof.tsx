@@ -7,7 +7,7 @@ const highlights = [
   },
   {
     value: 'Agent-ready',
-    label: 'Claude Code, Codex, and OpenCode — built right in.',
+    label: 'Claude Code, Codex, and OpenCode, built right in.',
   },
   {
     value: 'Still yours',

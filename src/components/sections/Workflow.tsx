@@ -26,7 +26,7 @@ const features = [
   },
   {
     title: 'Split panes & multiple cursors',
-    description: 'Work the way your brain works — side by side, with edits in all the right places.',
+    description: 'Work the way your brain works, side by side, with edits in all the right places.',
     image: './split-panes-multiple-cursors.png',
     alt: 'Quark editor with split panes and multiple cursors active',
   },
@@ -37,7 +37,7 @@ export function Workflow() {
     <FeatureSection id="workflow" tone="dark">
       <SectionIntro label="Workflow" heading="Everything you need. Right where you need it.">
         A great editor gets out of the way. Quark brings the tools that matter into one focused
-        space &mdash; so you can stay in the flow instead of hunting for it.
+        space, so you can stay in the flow instead of hunting for it.
       </SectionIntro>
 
       <div className="workflow-terminal">
