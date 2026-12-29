@@ -3,7 +3,7 @@
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 48px;
   align-items: start;
-  margin-top: 42px;
+  margin-top: 96px;
 }
 
 .agent-grid__kicker {
