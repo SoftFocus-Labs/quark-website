@@ -58,7 +58,7 @@ function App() {
             <span className="nav__name">Quark</span>
           </a>
           <nav className="nav__links" aria-label="Primary">
-            <a href="#agentic">Agentic</a>
+            <a href="#agentic">AI Features</a>
             <a href="#workflow">Workflow</a>
             <a href="#customize">Customize</a>
             <a className="nav__cta" href={GITHUB_URL} target="_blank" rel="noreferrer">
