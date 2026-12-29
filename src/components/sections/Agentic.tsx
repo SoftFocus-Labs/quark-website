@@ -9,7 +9,7 @@ const capabilities = [
   'Built-in support for Claude Code, Codex, and OpenCode',
   'See code appear in real time as agents work',
   'Review changes in context, without leaving your editor',
-  'AI features are optional, and not forced on the user'
+  'AI features are optional. Never forced'
 ]
 
 const highlights = [
